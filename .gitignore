@@ -30,8 +30,30 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
-.env*
+# env files - NEVER commit these (contains API keys, secrets)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.production
+
+# Supabase local config (may contain service role key)
+supabase/.temp/
+supabase/config.toml
+
+# Stripe webhook secrets
+.stripe/
+
+# SSL certificates / private keys
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Editor config with potential secrets
+.idea/
+.vscode/settings.json
 
 # vercel
 .vercel
